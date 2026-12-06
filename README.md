@@ -24,3 +24,5 @@ WebGL Computer Graphics at USM
 [Week 11](https://ianstjohn225.github.io/cos452-ianstjohn/week11/)
 
 [Week 12](https://ianstjohn225.github.io/cos452-ianstjohn/week12/)
+
+[Week 13](https://ianstjohn225.github.io/cos452-ianstjohn/week13/)
